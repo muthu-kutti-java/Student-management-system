@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" th:href="@{/StudentStyle.css}">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Student Registration</h2>
+    <form action="/Create" method="POST">
+
+        <div class="form-grid">
+
+            <!-- Student Name -->
+            <div class="form-group">
+                <label for="StudentName">Student Name</label>
+                <input type="text" id="StudentName" name="StudentName" required placeholder="Full Name">
+            </div>
+
+            <!-- Father's Name -->
+            <div class="form-group">
+                <label for="StudentFatherName">Father's Name</label>
+                <input type="text" id="StudentFatherName" name="StudentFatherName" required>
+            </div>
+
+            <!-- Mother's Name -->
+            <div class="form-group">
+                <label for="StudentMotherName">Mother's Name</label>
+                <input type="text" id="StudentMotherName" name="StudentMotherName" required>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="StudentEmail">Email Address</label>
+                <input type="email" id="StudentEmail" name="StudentEmail" required placeholder="example@email.com">
+            </div>
+
+            <!-- Date of Birth -->
+            <div class="form-group">
+                <label for="StudentDOB">Date of Birth</label>
+                <input type="date" id="StudentDOB" name="StudentDOB" required>
+            </div>
+
+            <!-- Gender (Radio Buttons) -->
+            <div class="form-group">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <label class="radio-option">
+                        <input type="radio" name="StudentGender" value="Male" required> Male
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="StudentGender" value="Female"> Female
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="StudentGender" value="Other"> Other
+                    </label>
+                </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+                <label for="StudentPhone">Phone Number</label>
+                <input type="tel" id="StudentPhone" name="StudentPhone" required placeholder="123-456-7890" pattern="[0-9]{10}">
+            </div>
+
+            <!-- Address (Full Width) -->
+            <div class="form-group full-width">
+                <label for="StudentAddress">Address</label>
+                <textarea id="StudentAddress" name="StudentAddress" rows="3" required placeholder="Full residential address"></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="submit-btn">Register Student</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
